@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SCORIK — audio to music sheets</title>
+
+<!-- Tipografía -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kodchasan:wght@400;700&display=swap" rel="stylesheet">
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- (Opcional) Alpine si querés reactivar los x-data / x-text -->
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+
+<style>
+    
+    /* --- ZIGZAG CENTRAL --- */
+    .zigzag .bg img{max-width:1090px;width:90%;align-items: center; margin-top: -45px;} /* zigzag grande centrado */
+    .zigzag .content{position:relative;z-index:1;}
+    .zigzag .bg { display: flex; justify-content: center; align-items: center;margin-left: -100px;}
+
+
+:root{
+    --violet:#B467F8;
+    --text:#3D2361;
+}
+
+.portfolio-header{
+    margin-top:20px;
+    margin-bottom:32px;
+    border-radius:80px;
+    border:12px solid var(--violet);
+    padding:500px 40px 70px;
+    position:relative;
+    overflow:hidden;
+}
+
+.portfolio-header::before{
+    content:"PORTFOLIO";
+    position:absolute;
+    inset:0;
+    font-family:'Kodchasan',system-ui,sans-serif;
+    font-weight:700;
+    letter-spacing:.35em;
+    font-size:80px;
+    color:rgba(180,120,255,0.18);
+    text-align:center;
+    top:230px;
+    pointer-events:none;
+}
+
+.header-inner{
+    position:relative;
+    text-align:center;
+}
+
+.header-title{
+    font-family:'Kodchasan',system-ui,sans-serif;
+    font-weight:700;
+    letter-spacing:.35em;
+    text-transform:uppercase;
+    font-size:75px;
+    margin:-300px 0 6px;
+    color: #5e3c8e;
+}
+
+.header-name{
+    font-family:'Kodchasan',system-ui,sans-serif;
+    font-weight:600;
+    letter-spacing:.18em;
+    font-size:28px;
+    margin-top: 100px;
+}
+
+.header-year{
+    font-family:'Kodchasan',system-ui,sans-serif;
+    letter-spacing:.45em;
+    text-transform:uppercase;
+    font-size:20px;
+    margin-top: 20px;
+}
+
+    /* Bloques alternados */
+    .kicker{color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.18em;font-size:12px;}
+    h2{font-weight:800;font-size:clamp(22px,3.2vw,28px);margin:0 0 6px}
+    .hero { margin-top: -2500px;}
+    .section{display:flex;align-items:center;gap:32px;margin-top:8px}
+    .section .text{flex:1 1 50%}
+    .section .media{flex:1 1 50%;min-height:260px}
+    .section.alt{flex-direction:row-reverse} /* derecha-izquierda */
+    section.block{padding:54px 0}
+    
+    body{
+    margin:0; font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+    color:#0E0E0E; background:#fff; line-height:1.5; overflow-x:hidden;
+    }
+.vinilo{ width: 300px ; position: absolute; top: 850px; left: 600px;border-radius: 60px;  }
+    .text-1{flex:0 0 60%; margin-left: 800px;margin-top: -20px; max-width: 1200px;font-size: 22px; font-family: 'Kodchasan', sans-serif;color: #5805A1; }
+
+    footer{padding:40px 0 80px}
+    .legal{color:var(--muted);font-size:13px}
+
+.text-3{ flex:0 0 80%;margin-right: 800px; max-width: 700px;font-size: 22px; font-family: 'Kodchasan', sans-serif;color: #5805A1; }
+.python{ width: 350px ; position: absolute; top: 1400px; right: 200px;  }
+.text-4{ flex:0 0 50%; margin-right: 30px;font-size: 25px;margin-top: 100px; font-family: 'Kodchasan', sans-serif;color: #5805A1; }
+.media-4{flex:1 1 50%;min-height:260px;}
+.notita-1{ width: 280px ; margin-left: 0px;margin-top: 450px;}
+.notita-2{ width: 280px ; margin-left: -350px;margin-top: -50px;}
+.notita-3{ width: 280px ; margin-left: 0px;margin-top: -400px;}
+
+
+.text-5{ flex:0 0 80%;margin-top: -15px; margin-left: -100px;font-size: 22px; font-family: 'Kodchasan', sans-serif;color: #5805A1; }
+
+.circulo-3{ width: 250px ; position: absolute; top: 2800px; right: 100px;  }
+
+.legal{ text-align: center; font-size: 20px; color: white; font-family: 'Kodchasan', sans-serif; display: horizontal; gap: 30px; }
+
+footer { margin:0 auto; padding: 50px; background-color: #B467F8; margin-top: -18px; }
+
+
+</style>
+
+    <header class="portfolio-header">
+    <div class="header-inner">
+    <div class="header-title">PORTFOLIO</div>
+    <div class="header-name">Victoria Meinrath</div>
+    <div class="header-year">2025</div>
+    </div>
+</header>
+
+    <main>
+    <!-- ZIGZAG grande centrado con textos por encima -->
+    <section class="zigzag">
+    <div class="bg">
+        <img src="img/Frame 1.png" alt="zigzag central">
+    </div>
+    
+        
+
+    <!-- HERO -->
+    <section class="hero">
+    </section>
+
+    <!-- ¿Qué somos? (Texto izquierda) -->
+    <section class="block">
+    <div class="container">
+        <div class="section">
+        <div class="text-1">
+            <div class="kicker"></div>
+            <h2>Sobre mí</h2>
+            <p>Soy Victoria Meinrath, estudiante de la especialidad de Tecnología de la Información y la Comunicación (TIC) en la Escuela Técnica ORT Belgrano, donde estoy próxima a graduarme en 2025. Me especializo en programación, con un foco fuerte en Python y desarrollo backend.
+
+Desde chica me interesó la tecnología y por eso participé durante dos años en un campamento de robótica, donde reforcé mis bases de programación, lógica y trabajo en equipo. A lo largo de la secundaria formé parte de distintos proyectos finales en ORT, lo que me permitió ver cómo una idea pasa de boceto a sistema real.
+
+Me considero una persona creativa, responsable y muy ordenada. Disfruto escribir código prolijo, entender cómo funcionan las cosas “por dentro” y, al mismo tiempo, seguir indicaciones claras cuando el proyecto lo requiere.</p>
+        </div>
+            <img src="img/Imagen de WhatsApp 2025-11-25 a las 00.38.48_96ea0ac6.jpg" alt="vinilo" class="vinilo">
+        </div>
+    </div>
+    </section>
+
+    <!-- ¿Qué Ofrecemos? (Texto derecha) -->
+    <section class="block">
+    <div class="container">
+        <div class="section alt">
+        <div class="text-3">
+            <div class="kicker"></div>
+            <h2>Habilidades principales</h2>
+            <p>Programación en Python con foco en lógica, manejo de datos y backend.
+
+Desarrollo de backend para proyectos que procesan información proveniente de sensores, máquinas o usuarios.
+
+Experiencia usando Unity, programando secuencias, lógica de juego y comportamiento de escenas.
+
+Capacidad para analizar problemas complejos, dividirlos en pasos y resolverlos de forma ordenada.
+
+Creatividad aplicada a la programación: buscar soluciones distintas y mejorar ideas existentes.
+
+Facilidad para seguir órdenes, respetar lineamientos y plazos, manteniendo una buena comunicación con el equipo.
+
+Hábito de documentar el trabajo para que otras personas puedan entender y continuar el desarrollo.</p>
+        </div>
+        <img src="img/image 20.png" alt="python"class="python">
+        </div>
+    </div>
+    </section>
+
+    <!-- ¿Cómo funciona? (Texto izquierda) -->
+    <section class="block">
+    <div class="container">
+        <div class="section">
+        <div class="media-4">
+            <div class="card-soft h-100 d-flex align-items-center justify-content-center">
+                <img src="img/image 18.png" alt="notita-1" class="notita-1">
+                <img src="img/image 21.png" alt="notita-2" class="notita-2">
+                <img src="img/image 19.png" alt="notita-3" class="notita-3">
+            </div>
+        </div>
+        <div class="text-4">
+            <div class="kicker"></div>
+            <h2>Lo que puedo aportar a un equipo</h2>
+            <p>Responsabilidad y orden para seguir un plan de trabajo y respetar los tiempos.
+
+Capacidad para seguir instrucciones, adaptarme a los roles del equipo y cumplir lo que se espera de mí.
+
+Pensamiento lógico para diseñar y programar la parte técnica de un proyecto, especialmente el backend.
+
+Creatividad para encontrar soluciones distintas y mejorar la experiencia final del usuario.
+
+Experiencia real en proyectos de colegio donde la programación no es solo teoría, sino código que tiene que funcionar de verdad.</p>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ¿Quiénes somos? (Texto derecha) -->
+    <section class="block">
+    <div class="container">
+        <div class="section alt">
+        <div class="media">
+            <img src="img/image 17.png" alt="circulo " class="circulo-3">
+        </div>
+        <div class="text-5">
+            <div class="kicker">Proyectos y práctica</div>
+            <h2>Durante mi tiempo en la especialidad TIC participé en varios proyectos finales donde pude aplicar programación, backend y lógica de sistemas:</h2>
+            <p> 5.º año — Scorik: transformador de música a partitura
+
+Rol principal en el backend del proyecto.
+
+Desarrollo de la lógica que toma el audio como entrada y participa en el proceso de convertirlo en información útil para generar la partitura.
+
+Trabajo en equipo para integrar mi parte con el resto del sistema.
+
+4.º año — Brik the Fish
+
+Proyecto realizado con Unity.
+
+Programé las secuencias y la lógica de un juego histográfico con un desarrollo complejo.
+
+Manejo de escenas, eventos y comportamiento del juego para que la experiencia sea coherente y dinámica.
+
+3.º año — PurificaTIC
+
+Encargada del backend que analizaba y procesaba los datos adquiridos por la máquina del proyecto.
+
+Tratamiento y organización de la información para que los resultados fueran claros y utilizables por el resto del equipo.
+
+Estas experiencias me ayudaron a mejorar mi forma de programar, entender mejor cómo trabajar con otros y llevar un proyecto desde la idea hasta algo funcional. </p>
+        </div>
+        </div>
+    </div>
+    </section>
+
+
+    <footer>
+    <div class="container">
+        <div class="legal">Linkedin: Victoria.Meinrath   --   GitHub: VictoriaMeinrath  --  celular: +54 9 11 3097-1107  --  email: tota.mein@gmail.com </div>
+    </div>
+    </footer>
+</main>
+
+
+</body>
+</html>
